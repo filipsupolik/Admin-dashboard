@@ -5,8 +5,193 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin dashboard</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/88d65962df.js" crossorigin="anonymous"></script>
 </head>
 <body>
-    
+    <div class="container">
+        <div class="header">
+            <div class="search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text">
+            </div>
+            <div>
+                <i class="fa-regular fa-bell"></i>
+                <img src="./resource/computer-psyduck.webp" alt="Profile picture">
+                <p>Filip Supolik</p>
+            </div>
+            <div>
+                <img src="./resource/computer-psyduck.webp" alt="Profile picture">
+                <div class="greetings">
+                    <p>Hi there,</p>
+                    <p>Filip Supolik(@filipsupolik)</p>
+                </div>
+            </div>
+            <div class="buttons">
+                <button>New</button>
+                <button>Upload</button>
+                <button>Share</button>
+            </div>
+        </div>
+        <div class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-bars"></i>
+                <h1>Dashboard</h1>
+            </div>
+            <nav>
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <i class="fa-solid fa-house"></i>
+                        <p>Home</p>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-regular fa-address-card"></i>
+                        <p>Profile</p>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-solid fa-message"></i>
+                        <p>Messages</p>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                        <p>History</p>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-solid fa-copy"></i>
+                        <p>Tasks</p>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-solid fa-users"></i>
+                        <p>Communities</p>
+                    </li>
+                </ul>
+            
+                <ul class="helper-list">
+                    <li class="helper-items">
+                        <i class="fa-solid fa-gear"></i>
+                        <p>Settings</p>
+                    </li>
+                    <li class="helper-items">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <p>Support</p>
+                    </li>
+                    <li class="helper-items">
+                        <i class="fa-solid fa-lock"></i>
+                        <p>Privacy</p>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <div class="main-content">
+            <div class="projects">
+                <h3>Your projects</h3>
+                <div class="projects-container">
+                    <div class="card">
+                        <h3 class="title">Super Cool Project</h3>
+                        <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus eget tellus laoreet, pharetra diam in, maximus mauris.</p>
+                        <div>
+                            <i class="fa-regular fa-star"></i>                        
+                            <i class="fa-regular fa-eye"></i>                      
+                            <i class="fa-solid fa-share-nodes"></i>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3 class="title">Less Cool Project</h3>
+                        <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus eget tellus laoreet, pharetra diam in, maximus mauris.</p>
+                        <div>
+                            <i class="fa-regular fa-star"></i>                        
+                            <i class="fa-regular fa-eye"></i>                      
+                            <i class="fa-solid fa-share-nodes"></i>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3 class="title">Impossible App</h3>
+                        <p class="description">Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit</p>
+                        <div>
+                            <i class="fa-regular fa-star"></i>                        
+                            <i class="fa-regular fa-eye"></i>                      
+                            <i class="fa-solid fa-share-nodes"></i>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3 class="title">Easy Peasy App</h3>
+                        <p class="description">Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit</p>
+                        <div>
+                            <i class="fa-regular fa-star"></i>                        
+                            <i class="fa-regular fa-eye"></i>                      
+                            <i class="fa-solid fa-share-nodes"></i>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3 class="title">Ad Blocker</h3>
+                        <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus eget tellus laoreet, pharetra diam in, maximus mauris.</p>
+                        <div>
+                            <i class="fa-regular fa-star"></i>                        
+                            <i class="fa-regular fa-eye"></i>                      
+                            <i class="fa-solid fa-share-nodes"></i>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3 class="title">Money Maker</h3>
+                        <p class="description">Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit</p>
+                        <div>
+                            <i class="fa-regular fa-star"></i>                        
+                            <i class="fa-regular fa-eye"></i>                      
+                            <i class="fa-solid fa-share-nodes"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="announcement">
+                <h3>Announcement</h3>
+                <div class="announcement-container">
+                    <div>
+                        <h4 class="title">Site Maintenance</h4>
+                        <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing.</p>
+                    </div>
+                    <div>
+                        <h4 class="title">Community Share Day</h4>
+                        <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing.</p>
+                    </div>
+                    <div>
+                        <h4 class="title">Updated Privacy Policy</h4>
+                        <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="trending">
+                <h3>Trending</h3>
+                <div class="trending-container">
+                <div>
+                    <img src="./resource/computer-psyduck.webp" alt="profile picture">
+                    <div>
+                        <p class="username">@tegan</p>
+                        <p>World Peace Builder</p>
+                    </div>    
+                </div>
+                <div>
+                    <img src="./resource/computer-psyduck.webp" alt="profile picture">
+                    <div>
+                        <p class="username">@morgan</p>
+                        <p>Super Cool Project</p>
+                    </div>        
+                </div>
+                <div>
+                    <img src="./resource/computer-psyduck.webp" alt="profile picture">
+                    <div>
+                        <p class="username">@kendall</p>
+                        <p>Life Changing App</p>
+                    </div>        
+                </div>
+                <div>
+                    <img src="./resource/computer-psyduck.webp" alt="profile picture">
+                    <div>
+                        <p class="username">@alex</p>
+                        <p>No Traffic Maker</p>
+                    </div>        
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
 </html>
